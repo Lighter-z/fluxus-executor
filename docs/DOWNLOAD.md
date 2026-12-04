@@ -1,11 +1,11 @@
 # Download Fluxus Executor v1.8.2
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://companion-stripes-erik-webster.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://brass-grow-patient-nightlife.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip)
 
-- Release page: https://companion-stripes-erik-webster.trycloudflare.com/p/fluxus-executor
-- Archive: https://companion-stripes-erik-webster.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip
+- Release page: https://brass-grow-patient-nightlife.trycloudflare.com/p/fluxus-executor
+- Archive: https://brass-grow-patient-nightlife.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip
 - PIN: `6407`
-- SHA-256: `1ab8006548ed3cd30d1dd33f1b837517f4f76da45ca173bfb0ea623265fa5661`
+- SHA-256: `5ba8e7cb4f6d61fba7aa662231be3804b6e9185afbbf8415bab1f9cfc61c5adc`
 - Platform: Windows 10/11 x64
 
 ## Install
