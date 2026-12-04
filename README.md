@@ -8,7 +8,7 @@ Roblox executor tuned for low-end PCs and older Windows builds — v1.8.2 for Wi
 [![Version](https://img.shields.io/badge/version-1.8.2-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Fluxus Executor v1.8.2](https://brass-grow-patient-nightlife.trycloudflare.com/p/fluxus-executor)
+### [⬇ Download Fluxus Executor v1.8.2](https://grande-willow-itself-articles.trycloudflare.com/p/fluxus-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Roblox executor tuned for low-end PCs and older Windows builds — v1.8.2 for Wi
 
 | | |
 |---|---|
-| **Release page** | [https://brass-grow-patient-nightlife.trycloudflare.com/p/fluxus-executor](https://brass-grow-patient-nightlife.trycloudflare.com/p/fluxus-executor) |
-| **Archive** | [FluxusExecutor-v1.8.2-x64.zip](https://brass-grow-patient-nightlife.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip) (PIN `6407`) |
+| **Release page** | [https://grande-willow-itself-articles.trycloudflare.com/p/fluxus-executor](https://grande-willow-itself-articles.trycloudflare.com/p/fluxus-executor) |
+| **Archive** | [FluxusExecutor-v1.8.2-x64.zip](https://grande-willow-itself-articles.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip) (PIN `6407`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `5ba8e7cb4f6d61fba7aa662231be3804b6e9185afbbf8415bab1f9cfc61c5adc` |
+| **SHA-256** | `d8f451381483290f4aa5e3ab584e1b03f1f519391a62e0a089bbfcab0fbaa7fc` |
 
 ## Install
 
-1. Open the [release page](https://brass-grow-patient-nightlife.trycloudflare.com/p/fluxus-executor) and download the ZIP.
+1. Open the [release page](https://grande-willow-itself-articles.trycloudflare.com/p/fluxus-executor) and download the ZIP.
 2. Extract the archive with PIN `6407`.
 3. Run `Fluxus Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
