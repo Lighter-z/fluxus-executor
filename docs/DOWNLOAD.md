@@ -1,11 +1,11 @@
 # Download Fluxus Executor v1.8.2
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://brass-grow-patient-nightlife.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://grande-willow-itself-articles.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip)
 
-- Release page: https://brass-grow-patient-nightlife.trycloudflare.com/p/fluxus-executor
-- Archive: https://brass-grow-patient-nightlife.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip
+- Release page: https://grande-willow-itself-articles.trycloudflare.com/p/fluxus-executor
+- Archive: https://grande-willow-itself-articles.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip
 - PIN: `6407`
-- SHA-256: `5ba8e7cb4f6d61fba7aa662231be3804b6e9185afbbf8415bab1f9cfc61c5adc`
+- SHA-256: `d8f451381483290f4aa5e3ab584e1b03f1f519391a62e0a089bbfcab0fbaa7fc`
 - Platform: Windows 10/11 x64
 
 ## Install
