@@ -8,7 +8,7 @@ Roblox executor tuned for low-end PCs and older Windows builds — v1.8.2 for Wi
 [![Version](https://img.shields.io/badge/version-1.8.2-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Fluxus Executor v1.8.2](https://protest-representatives-membrane-brochures.trycloudflare.com/p/fluxus-executor)
+### [⬇ Download Fluxus Executor v1.8.2](https://companion-stripes-erik-webster.trycloudflare.com/p/fluxus-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Roblox executor tuned for low-end PCs and older Windows builds — v1.8.2 for Wi
 
 | | |
 |---|---|
-| **Release page** | [https://protest-representatives-membrane-brochures.trycloudflare.com/p/fluxus-executor](https://protest-representatives-membrane-brochures.trycloudflare.com/p/fluxus-executor) |
-| **Archive** | [FluxusExecutor-v1.8.2-x64.zip](https://protest-representatives-membrane-brochures.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip) (PIN `6407`) |
+| **Release page** | [https://companion-stripes-erik-webster.trycloudflare.com/p/fluxus-executor](https://companion-stripes-erik-webster.trycloudflare.com/p/fluxus-executor) |
+| **Archive** | [FluxusExecutor-v1.8.2-x64.zip](https://companion-stripes-erik-webster.trycloudflare.com/dl/FluxusExecutor-v1.8.2-x64.zip) (PIN `6407`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `2fa9c50ad56a6edf4b401152e2de9540a7dc40eabdc862a4f5b97387116dfcc5` |
+| **SHA-256** | `1ab8006548ed3cd30d1dd33f1b837517f4f76da45ca173bfb0ea623265fa5661` |
 
 ## Install
 
-1. Open the [release page](https://protest-representatives-membrane-brochures.trycloudflare.com/p/fluxus-executor) and download the ZIP.
+1. Open the [release page](https://companion-stripes-erik-webster.trycloudflare.com/p/fluxus-executor) and download the ZIP.
 2. Extract the archive with PIN `6407`.
 3. Run `Fluxus Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
