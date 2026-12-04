@@ -5,7 +5,7 @@
 - Release page: https://cdn-cca1b8e4.autoant.net/p/fluxus-executor
 - Archive: https://cdn-cca1b8e4.autoant.net/dl/FluxusExecutor-v1.8.2-x64.zip
 - PIN: `6407`
-- SHA-256: `2436be99ed7f15abc44dacbc412162fb40f37eb48fac11704a792a778001e7fa`
+- SHA-256: `f5e77c12c6f7af5967f8c63039eb864dc01ad0629eec0aaca9c65ae3ce6d5065`
 - Platform: Windows 10/11 x64
 
 ## Install
