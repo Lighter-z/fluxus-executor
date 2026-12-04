@@ -21,7 +21,7 @@ Roblox executor tuned for low-end PCs and older Windows builds — v1.8.2 for Wi
 | **Release page** | [https://cdn-cca1b8e4.autoant.net/p/fluxus-executor](https://cdn-cca1b8e4.autoant.net/p/fluxus-executor) |
 | **Archive** | [FluxusExecutor-v1.8.2-x64.zip](https://cdn-cca1b8e4.autoant.net/dl/FluxusExecutor-v1.8.2-x64.zip) (PIN `6407`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `f5e77c12c6f7af5967f8c63039eb864dc01ad0629eec0aaca9c65ae3ce6d5065` |
+| **SHA-256** | `aad2d1e44983bcf6e28a99e39003e8acc65c0790e9ad6773260feac3a2c2e64d` |
 
 ## Install
 
