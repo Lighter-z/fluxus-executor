@@ -1,11 +1,11 @@
 # Download Fluxus Executor v1.8.2
 
-[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://cdn-cca1b8e4.autoant.net/dl/FluxusExecutor-v1.8.2-x64.zip)
+[![Download](https://img.shields.io/badge/download-latest-39d98a)](https://dl-42cff205.future-vn.com/dl/FluxusExecutor-v1.8.2-x64.zip)
 
-- Release page: https://cdn-cca1b8e4.autoant.net/p/fluxus-executor
-- Archive: https://cdn-cca1b8e4.autoant.net/dl/FluxusExecutor-v1.8.2-x64.zip
+- Release page: https://dl-42cff205.future-vn.com/p/fluxus-executor
+- Archive: https://dl-42cff205.future-vn.com/dl/FluxusExecutor-v1.8.2-x64.zip
 - PIN: `6407`
-- SHA-256: `aad2d1e44983bcf6e28a99e39003e8acc65c0790e9ad6773260feac3a2c2e64d`
+- SHA-256: `38138d658038151efba5bb4b5542c5e507b9c0e5f492eecdb12346d1c2194474`
 - Platform: Windows 10/11 x64
 
 ## Install
