@@ -8,7 +8,7 @@ Roblox executor tuned for low-end PCs and older Windows builds — v1.8.2 for Wi
 [![Version](https://img.shields.io/badge/version-1.8.2-39d98a)](#)
 [![Status](https://img.shields.io/badge/status-stable-39d98a)](#)
 
-### [⬇ Download Fluxus Executor v1.8.2](https://dl-42cff205.future-vn.com/p/fluxus-executor)
+### [⬇ Download Fluxus Executor v1.8.2](https://dl-62515a80.x-productions.vn/p/fluxus-executor)
 
 </div>
 
@@ -18,14 +18,14 @@ Roblox executor tuned for low-end PCs and older Windows builds — v1.8.2 for Wi
 
 | | |
 |---|---|
-| **Release page** | [https://dl-42cff205.future-vn.com/p/fluxus-executor](https://dl-42cff205.future-vn.com/p/fluxus-executor) |
-| **Archive** | [FluxusExecutor-v1.8.2-x64.zip](https://dl-42cff205.future-vn.com/dl/FluxusExecutor-v1.8.2-x64.zip) (PIN `6407`) |
+| **Release page** | [https://dl-62515a80.x-productions.vn/p/fluxus-executor](https://dl-62515a80.x-productions.vn/p/fluxus-executor) |
+| **Archive** | [FluxusExecutor-v1.8.2-x64.zip](https://dl-62515a80.x-productions.vn/dl/FluxusExecutor-v1.8.2-x64.zip) (PIN `6407`) |
 | **Platform** | Windows 10 / 11 x64 |
-| **SHA-256** | `9bc49f58c5b1fee369113efa71998744a6cedfb71464e74429cee0151e78d359` |
+| **SHA-256** | `4620c770710323d2ec08d81e2d866f3307bffbd3cdc7dfe2b75f77bb6a60353c` |
 
 ## Install
 
-1. Open the [release page](https://dl-42cff205.future-vn.com/p/fluxus-executor) and download the ZIP.
+1. Open the [release page](https://dl-62515a80.x-productions.vn/p/fluxus-executor) and download the ZIP.
 2. Extract the archive with PIN `6407`.
 3. Run `Fluxus Executor Setup` (or the `.cmd` launcher).
 4. If SmartScreen appears: **More info → Run anyway**.
